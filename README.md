@@ -17,3 +17,15 @@
 
 创作者普遍存在“知道爆款长什么样，但不知道自己的内容差在哪里”的问题。我们通过拆解 100+ 篇真实爆款笔记，将经验性判断转化为可量化的分析维度，并结合大模型进行语义级归因，让优化建议真正可执行。
 
+## 页面预览
+
+
+<img width="488" height="1014" alt="image" src="https://github.com/user-attachments/assets/e9defcd0-6703-460d-89f0-9415ca5056ff" />
+
+<img width="474" height="1004" alt="image" src="https://github.com/user-attachments/assets/18469186-ac94-4a1d-a6be-8219f8318b9f" />
+
+<img width="431" height="811" alt="image" src="https://github.com/user-attachments/assets/a0bd7987-d703-4a35-8b1e-b5d77e3e4702" />
+
+
+
+<img width="447" height="974" alt="image" src="https://github.com/user-attachments/assets/4e44b5d7-7fa7-4adf-bcbc-24d3551eef1f" />
